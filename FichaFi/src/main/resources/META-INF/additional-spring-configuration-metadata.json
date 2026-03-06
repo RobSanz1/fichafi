@@ -1,0 +1,39 @@
+{
+  "properties": [
+    {
+      "name": "spring.mvc.cors.allowed-headers",
+      "type": "java.lang.String",
+      "description": "Permite encabezados CORS"
+    },
+    {
+      "name": "spring.mvc.cors.allowed-origin-patterns",
+      "type": "java.lang.String",
+      "description": "Permite cualquier origen de los datos CORS"
+    },
+    {
+      "name": "spring.mvc.cors.allowed-methods",
+      "type": "java.lang.String",
+      "description": "Permite que solo varios métodos interactúen con el CORS"
+    },
+    {
+      "name": "spring.mvc.cors.allowed-origins",
+      "type": "java.lang.String",
+      "description": "Permite que solo varios orígenes interactúen con el CORS"
+    },
+    {
+      "name": "spring.web.resources.static-locations",
+      "type": "java.lang.String",
+      "description": "Permite que los recursos estáticos accedan desde cualquier localización"
+    },
+    {
+      "name": "app.admin.password",
+      "type": "java.lang.String",
+      "description": "La contraseña del Empleado ADMIN (guardada como variable del sistema)"
+    },
+    {
+      "name": "app.admin.username",
+      "type": "java.lang.String",
+      "description": "El nombre de usuario del Empleado ADMIN"
+    }
+  ]
+}
